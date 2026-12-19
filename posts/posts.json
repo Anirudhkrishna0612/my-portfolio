@@ -1,0 +1,105 @@
+[
+ {
+  "slug": "easy-leetcode-problem-beat-me-16-times",
+  "title": "An “Easy” LeetCode problem beat me 16 times",
+  "summary": "I met LeetCode 643 in an assessment and failed it 16 times. Two months later I recognised it as a sliding window problem and solved it in minutes.",
+  "body": [
+   "In October, an “Easy” LeetCode problem beat me 16 times. Today, I solved it in a few minutes. The problem didn’t change. I did.",
+   "Two months ago, during an assessment, I came across LeetCode 643: Maximum Average Subarray I. It’s labeled as an Easy problem. For me, it wasn’t.",
+   "I tried one approach. Wrong Answer. Tried again. Wrong Answer. Again. Wrong Answer. Eventually, frustration took over. I started forcing solutions, followed by a series of Time Limit Exceeded errors. 16 submissions later, I still couldn’t solve it. So I moved on, finished the other questions in the assessment, and left it behind.",
+   "Today, while browsing LeetCode, I stumbled across the same problem. Something felt different. Two months ago, my first instinct was to calculate everything from scratch. Today, my first thought was: “This is a Sliding Window problem.” A few minutes later, the solution was accepted.",
+   "The most interesting part isn’t that I solved the problem. It’s that I recognised something I couldn’t see two months ago. Back then, I saw a confusing array problem. Today, I saw a familiar pattern. That’s what consistent practice does.",
+   "Growth rarely feels dramatic while it’s happening. You don’t wake up one day feeling smarter. You keep learning, practising, debugging, making mistakes, and showing up. Then one day, you revisit something that once frustrated you and solve it almost naturally.",
+   "That’s when you realise the hours were adding up, even when you couldn’t see the progress. It was never just about talent. It was about consistency."
+  ],
+  "tags": [
+   "LeetCode",
+   "Growth"
+  ]
+ },
+ {
+  "slug": "super-dream-2-3-to-3-3",
+  "title": "Super Dream: 2/3, then 3/3, then 3/3",
+  "summary": "How I went from 2/3 in my first coding round to 3/3 twice, and became one of 150+ students selected out of 3,000+.",
+  "body": [
+   "The result says “Super Dream.” The journey says 2/3, then 3/3, then 3/3.",
+   "I’m now one of the 150+ students selected for the Super Dream category in our campus placements, out of 3,000+ students who participated. The 150+ selected students come from multiple departments, with over 90% from CSE, along with students from other branches. As an ECE student, being part of this group makes the milestone especially meaningful to me.",
+   "The selection process involved multiple coding and aptitude assessments. In the first major coding round, I got 2/3. I could solve the matrix and string-based questions, but the decimal-to-binary problem was new to me. So I practiced. Next coding assessment: 3/3. Final one: 3/3. I did all my coding rounds in Java, with questions generally ranging from Easy to Medium.",
+   "A small clarification about the placement structure: students can attend Dream and Super Dream company drives as permitted by the placement process. The Super Dream selection places students in a smaller pool with access to a broader set of these opportunities.",
+   "For me, the most satisfying part isn’t just the final selection. It’s the improvement. The late nights learning, coding, breaking things, debugging, and starting again slowly turned into results.",
+   "This category is a placement classification, not a ranking of students or a measure of anyone’s worth. Every student has a different journey, and I’m simply proud of the work that got me here."
+  ],
+  "tags": [
+   "Placements",
+   "Java"
+  ]
+ },
+ {
+  "slug": "the-terminal-went-blank",
+  "title": "The terminal went blank. The judge was waiting.",
+  "summary": "VINHACK at VIT Vellore: 30 hours, about 300 teams, 90 selected for round two, and a lesson about knowing every line of your own code.",
+  "tags": [
+   "Hackathons",
+   "Learning"
+  ],
+  "body": [
+   "The terminal went blank. The judge was waiting. 300 teams were competing.",
+   "1 week and 3 days ago, I walked into VIT Vellore with my team for VINHACK, a 30-hour hackathon as part of graVITas ’26. Around 300 teams entered the first round. Only 90 would make it to the second.",
+   "Thursday was spent brainstorming. We found a complex FinTech problem statement with several restrictions and decided to take it. Our project was SpectraLedger, a B2B marketplace for leasing unused network capacity between enterprises. I handled the Java backend, building the financial side with Java and Spring Boot: trade execution, settlement, balances, a double-entry ledger and idempotency to prevent duplicate settlements. My teammates built the frontend and the AI engine, and I eventually integrated all three into one working system.",
+   "Then Round 1 started. When the judge came to our table, my backend output, which had worked perfectly minutes earlier, suddenly disappeared. I tried everything. Nothing. While a teammate was explaining the project, I kept working on it. A few minutes later, the output was back. But by then, we genuinely thought we were done. The judges challenged our idea from every direction: fiber being faster, whether companies would care about unused capacity, and whether the idea could actually be implemented. We went back to our room devastated.",
+   "Then the mail came. Our team was among the 90 selected from approximately 300 teams. We had two hours before Round 2. We skipped lunch, hadn’t slept the previous night, and went straight back to work. We researched the unanswered questions, changed our framing, improved the frontend and connected everything into one system.",
+   "Then came the second review. This time, I handled most of the technical explanation. The judge asked about my Java backend. I explained it. She went deeper. I explained that too. Then she asked about the AI and Python side. My teammates looked at me.",
+   "I wasn’t afraid of the judge. I was afraid of not knowing my own code. A significant part of that code had been written with AI assistance. We could use it, but we couldn’t properly explain how it worked. The judge made the point that stayed with me: if you can’t explain your solution, how can it be accepted as a solution?",
+   "The lesson isn’t that vibe coding is wrong. It’s simply: know what you put into your code. If you call it your project, you should understand it, explain it and debug it.",
+   "We didn’t make it to the final round, but I walked away with a lot. I still get nervous while presenting, but I keep going. Maybe confidence isn’t the absence of fear. It’s continuing while you’re afraid.",
+   "Thank you graVITas, VINHACK, Sathyabama Institute of Science and Technology, and my teammates Alwin Tamilselvan, Baskar S, Hari Raghav and Darshaan Arun for the experience, sleepless debugging and last-minute fixes. 30 hours. 300 teams. 90 selected. One project. A lot of lessons."
+  ]
+ },
+ {
+  "slug": "engineering-students-wait-until-final-year",
+  "title": "Most engineering students wait until final year. I didn’t.",
+  "summary": "What I actually did by the end of second year: a paid internship, hackathons, and learning computer science from an ECE branch.",
+  "tags": [
+   "Career",
+   "Growth"
+  ],
+  "body": [
+   "Most engineering students wait until their final year to get serious. I didn’t. As my second year comes to an end, here’s what I’ve actually done so far.",
+   "1. My first internship (paid): IT Intern (Java full-stack) at Altius Telecom Infrastructure. I worked on two full-stack applications using Java. Contact Flow: a complete contact management system with dynamic search and CRUD operations. Zenith Prove: a secure online exam platform using Spring Boot and Angular with JWT authentication and real-time exam handling. This was the point where I stopped just learning and started building.",
+   "2. Hackathons, from early exposure to results. Hackathon 1 (12th holidays, before college): exposure. Hackathon 2 (2nd year): effort, but no result. Hackathon 3 (one week later): better execution, better clarity. We built a working application around our solution and presented it using real government data, explaining its potential impact on India’s GDP. We were selected as one of the 5 winning teams out of 55 and recognised with a cash award. That improvement didn’t come from talent. It came from learning fast and showing up again.",
+   "3. Workshops and events. I attended multiple sessions that gave me more practical understanding than regular classes.",
+   "4. Learning beyond my branch. I’m an ECE student, but I’m actively building my foundation in Computer Science.",
+   "If you’re starting engineering this year: don’t wait for the “right time.” Start early. Try things. Fail. Improve. You’ll figure it out on the way."
+  ]
+ },
+ {
+  "slug": "hackathon-that-changed-how-i-see-myself",
+  "title": "A hackathon that changed how I see myself",
+  "summary": "I almost didn’t attend Innoverse 26 because I doubted my English. I came out wanting to attend more hackathons.",
+  "body": [
+   "The day before the hackathon, I honestly didn’t even want to attend. I believed my English communication wasn’t good enough, and I was unsure whether I would be able to explain anything confidently. But on the day of the event, I walked into the hall with a simple mindset: “Whatever happens, I will survive this.”",
+   "At Innoverse 26, at Sathyabama Institute of Science and Technology, my team and I worked on a real-world public transportation challenge: the lack of real-time insights into bus occupancy and passenger flow. In many transit systems, fleet managers only react when buses are already overcrowded, which causes delays, inefficiencies, and poor passenger experience.",
+   "To address this, we developed MetroConnect, a Transit Intelligence and Fleet Command Center. Our approach was to use existing ETM (Electronic Ticket Machine) data to estimate passenger flow, predict occupancy levels, and recommend timely actions like dispatching relief buses. A Python Flask API handled the ML-based prediction model, a Java Spring Boot backend integrated the services, and an Angular frontend visualised real-time insights and fleet dashboards.",
+   "But the biggest transformation for me wasn’t technical. When the first judge arrived, I asked my teammate to explain the project. Halfway through, he got stuck. At that moment, I stepped in and took over. My hands were trembling, but I explained the entire system. When I finished, my teammates applauded. That moment gave me confidence I didn’t know I had.",
+   "The next two judges came, and this time I explained everything freely. I entered the hackathon worried about speaking in English. I walked out excited to attend more hackathons, build better systems, and confidently explain them.",
+   "Hackathons taught me that building the solution is only half the battle. The other half is communicating the impact of what you built."
+  ],
+  "tags": [
+   "Hackathons",
+   "Growth"
+  ]
+ },
+ {
+  "slug": "hack-the-horizon-36-hours",
+  "title": "Hack The Horizon: 36 hours at VIT Chennai",
+  "summary": "My first hackathon, in the holidays before college: an intense 36-hour build with very little sleep.",
+  "tags": [
+   "Hackathons"
+  ],
+  "body": [
+   "Thrilled to share my experience at the Hack The Horizon hackathon hosted at VIT Chennai on August 6th and 7th. It was an intense yet incredibly rewarding 36-hour journey of innovation and collaboration.",
+   "I pushed my technical boundaries, learned from brilliant minds, and contributed to developing a solution that I believe holds the potential to make a real impact. While sleep was minimal, the adrenaline and excitement kept me going.",
+   "A massive shoutout to the organizers for creating such an inspiring platform for young innovators."
+  ]
+ }
+]
